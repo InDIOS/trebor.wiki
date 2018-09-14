@@ -49,7 +49,7 @@ The value of the `$html` directive can be a javascript expression that return a 
 
 For control what is show in some cases the `if else` statement is very powerfull, for that cases `trebor` has some directive.
 
-The `$if` directive work like an `if`, it's take an expression that evaluete to true or false and, in case of the value be thruty, show the element:
+The `$if` directive work like an `if`, it's take an expression that evaluate to true or false and, in case of the value be truth, show the element:
 
 ```html
 <h1 $if="thruty">This is shown</h1>
