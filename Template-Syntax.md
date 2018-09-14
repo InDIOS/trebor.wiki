@@ -29,7 +29,7 @@ If you want insert a piece of html code you must use the `$html` special attribu
 </div>
 ```
 
-or if you want to escape some special attribute or evaluation from compilation just leaf the directive without a value:
+or if you want to escape some special attribute or evaluation from compilation just leave the directive without a value:
 
 ```html
 <div $html>
