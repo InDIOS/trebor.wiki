@@ -1,4 +1,4 @@
-## Getting starter
+## Getting started
 
 Once you have installed the module you can begin to do components for your application. Let's learn how do can do it.
 
