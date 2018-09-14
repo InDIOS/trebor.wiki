@@ -75,4 +75,4 @@ Open the `index.html` in your favorite browser and see what happened. Play with 
 
 You should see how `'World'` was replaced with `'some body'` instantly. Is it not this fabulous? 👏😜
 
-Now take a look to the `template syntax section` to see how work with other amazing things
+Now take a look to the [Template Syntax section](https://github.com/InDIOS/trebor/wiki/Template-Syntax) to see how work with other amazing things
