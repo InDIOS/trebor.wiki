@@ -70,7 +70,7 @@ Other usefull directive is `$else-if` that work as an `else if` condition:
 <h1 $else>Then this is shown</h1>
 ```
 
-if you want to show a serie of elements, use a `<template>` element with this directives:
+If you want to show a serie of elements, use a `<template>` element with this directives:
 
 ```html
 <template $if="thruty === 'true'">
