@@ -70,6 +70,25 @@ Other usefull directive is `$else-if` that work as an `else if` condition:
 <h1 $else>Then this is shown</h1>
 ```
 
+if you want to show a serie of elements, use a `<template>` element with this directives:
+
+```html
+<template $if="thruty === 'true'">
+  <p>This is shown</p>
+  <span>and this too</span>
+</template>
+
+<template $else-if="thruty === 'false'">
+  <p>This other is shown</p>
+  <span>and this other too</span>
+</template>
+
+<template $else>
+  <p>Then this is shown</p>
+  <span>and this too</span>
+</template>
+```
+
 > Note: `$else-if` and `$else` are invalid if they are not preceded with an `$if`. This type of mistake provocate an error in compilation time.
 
 ### Loops
