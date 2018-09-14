@@ -10,7 +10,7 @@ what if can create all components without useless code and can run it self?. Tha
 The recommended installation method is through npm who pairs nicely with Webpack or Rollup
 
 ```bash
-$ npm i trebor
+~$ npm i trebor
 ```
 
 ### Usage with bundlers
@@ -37,7 +37,7 @@ import trebor from 'trebor/plugin';
 Or it can be used as a `CLI` to compile stand-alone components
 
 ```bash
-$ npm i trebor -g
+~$ npm i trebor -g
 ```
 
 ### Options
@@ -51,7 +51,7 @@ $ npm i trebor -g
 #### CLI
 Type `-help` in the console to look the cli options
 ```bash
-$ trebor -help
+~$ trebor -help
 ```
 
 Now you can go to the next section for learn how to work with this compiler and do awesome things. 
