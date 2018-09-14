@@ -5,13 +5,13 @@ Once you have installed the module you can begin to do components for your appli
 First we need a workspace folder, so, let's do it
 
 ```bash
-$ mkdir trebor-example && cd trebor-example
+~$ mkdir trebor-example && cd trebor-example
 ```
 
 Now we will create a file named `hello-world.html` in the workspace folder
 
 ```bash
-$ touch hello-world.html
+~$ touch hello-world.html
 ```
 
 It is time to work with a text editor now, so, open your favorite and put this code in the file:
@@ -41,7 +41,7 @@ Well, because i like Vue and Angular syntax, some of expression are similar to t
 So, let's compile the file and look what happened
 
 ```bash
-$ trebor -i hello-world.html
+~$ trebor -i hello-world.html
 ```
 > Note: Take a look to the options and how to use `trebor` typing `trebor -help` in the console.
 
