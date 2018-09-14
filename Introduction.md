@@ -45,6 +45,8 @@ $ npm i trebor -g
 #### Loader and Plugin
 
 * `comments`: <`boolean`> Whether or not put comments in generated code.
+* `include`: <`string`> Pattern for files to include. **Rollup plugin only**.
+* `exclude`: <`string`> Pattern for files to exclude. **Rollup plugin only**.
 
 #### CLI
 Type `-help` in the console to look the cli options
