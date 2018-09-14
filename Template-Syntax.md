@@ -46,6 +46,32 @@ See how the Mustache syntax was not touched and rendered as is.
 The value of the `$html` directive can be a javascript expression that return a string with the html to be inserted or none if you want escape expressions.
 
 ### Conditionals
+
+For control what is show in some cases the `if else` statement is very powerfull, for that cases `trebor` has some directive.
+
+The `$if` directive work like an `if`, it's take an expression that evaluete to true or false and, in case of the value be thruty, show the element:
+
+```html
+<h1 $if="thruty">This is shown</h1>
+<h1 $else>This other is shown</h1>
+```
+
+In this case, the `$if` directive is used alongside of an `$else` to simulate a conditional, but in some cases it can be used alone, to show or not an element:
+
+```html
+<h1 $if="thruty">This is shown only if evaluate to true</h1>
+```
+
+Other usefull directive is `$else-if` that work as an `else if` condition:
+
+```html
+<h1 $if="thruty === 'true'">This is shown</h1>
+<h1 $else-if="thruty === 'false'">This other is shown</h1>
+<h1 $else>Then this is shown</h1>
+```
+
+> Note: `$else-if` and `$else` are invalid if they are not preceded with an `$if`. This type of mistake provocate an error in compilation time.
+
 ### Loops
 ### Bind attributes
 ### Input values
