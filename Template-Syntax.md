@@ -103,7 +103,7 @@ Make a loop with `trebor` is very simple and intuitive. With the `$for` directiv
 </ul>
 ```
 
-In some cases is necessary have access to the loop `index`. To do that you have to provide an argument in next to the iterable variable like this:
+In some cases is necessary have access to the loop `index`. To do that you have to provide an argument next to the iterable variable like this:
 
 ```html
 <ul>
