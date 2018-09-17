@@ -92,6 +92,36 @@ If you want to show a serie of elements, use a `<template>` element with this di
 > Note: `$else-if` and `$else` are invalid if they are not preceded with an `$if`. This type of mistake provocate an error in compilation time.
 
 ### Loops
+
+Make a loop with `trebor` is very simple and intuitive. With the `$for` directive you can iterate over arrays or over objects and have control of the values.
+
+```html
+<ul>
+  <li $for="item in items">
+    {{ item }}
+  </li>
+</ul>
+```
+
+In some cases is necessary have access to the loop `index`. To do that you have to provide an argument in next to the iterable variable like this:
+
+```html
+<ul>
+  <li $for="(item, i) in items">
+    {{ i + 1 }}. {{ item }}
+  </li>
+</ul>
+```
+
+When you iterate over an object, this second argument becomes the key of the property analized:
+
+```html
+<ul>
+  <li $for="(value, key) in obj">
+    {{ key }}: {{ value }}
+  </li>
+</ul>
+```
 ### Bind attributes
 ### Input values
 ### Events
