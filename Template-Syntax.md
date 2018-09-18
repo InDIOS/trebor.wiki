@@ -122,6 +122,36 @@ When you iterate over an object, this second argument becomes the key of the pro
   </li>
 </ul>
 ```
+
+You can iterate over a number, range, array or object expressions too if you want a faster loop:
+
+```html
+<!-- over an array expression -->
+<ul>
+  <li $for="value in [1, 2, 3, 4, 5]">
+    {{ value }}
+  </li>
+</ul>
+<!-- over a object expression -->
+<ul>
+  <li $for="(value, key) in { a: 'a', b: 'b' }">
+    {{ key }}: {{ value }}
+  </li>
+</ul>
+<!-- over a number -->
+<ul>
+  <li $for="value in 5">
+    {{ value }}
+  </li>
+</ul>
+<!-- over a range -->
+<ul>
+  <li $for="value in 1..5">
+    {{ value }}
+  </li>
+</ul>
+```
+
 ### Bind attributes
 ### Input values
 ### Events
