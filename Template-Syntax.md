@@ -152,8 +152,8 @@ You can iterate over a number, range, array or object expressions too if you wan
 </ul>
 ```
 
-### Bind attributes
 ### Input values
+### Bind attributes
 ### Events
 ### Element References
 ### Directives
