@@ -152,7 +152,60 @@ You can iterate over a number, range, array or object expressions too if you wan
 </ul>
 ```
 
+Like `$if` directive, with the `$for` attribute you can show multiple elements each time it iterate using a `<template>` element:
+
+```html
+<template $for="(value, key) in obj">
+  <h1>{{ key }}</h1>
+  <span>{{ value }}</span>
+</template>
+```
+
+The code above show a `<h1>` and a `<span>` each time, without a wrapper element.
+
 ### Input values
+
+To work easily with `<input>`, `<textarea>` and `<select>` elements `trebor` has the `$value` directive. This directive are used to do two way data binding in mentioned elements, updating the value of the element acording to the value it acept:
+
+```html
+<!-- Text binding -->
+<input type="text" $value="someTextVariable">
+<span>{{ typeof someTextVariable }} value: {{ someTextVariable }}</span>
+
+<!-- Boolean binding -->
+<input type="checkbox" $value="someBooleanVariable">
+<span>{{ typeof someBooleanVariable }} value: {{ someBooleanVariable }}</span>
+
+<!-- Number binding -->
+<input type="number" $value="someNumberVariable">
+<span>{{ typeof someNumberVariable }} value: {{ someNumberVariable }}</span>
+
+<!-- Select binding -->
+<span>Selected value: {{ someVariable }}</span>
+<select $value="someVariable">
+  <option value="value1">Value 1</option>
+  <option value="value2">Value 2</option>
+  <option value="value3">Value 3</option>
+</select>
+```
+
+Other directive that work similar to `$value` is `$name`. This directive is used when you have a group of checkboxes or radio buttons. It bind the value of each `<input>` element to a variable on the model and update this value whenever it change:
+
+```html
+<!-- Checkbox group -->
+<label>Colors selected: [{{ colors.join(', ') }}]</label><br>
+<input type="checkbox" $name="colors" value="Red">Red<br>
+<input type="checkbox" $name="colors" value="Green">Green<br>
+<input type="checkbox" $name="colors" value="Blue">Blue
+
+<!-- Radio group -->
+<label>Favorite fruit: {{ fruit }}</label><br>
+<input type="radio" $name="fruit" value="Apple">Apple<br>
+<input type="radio" $name="fruit" value="Orange">Orange<br>
+<input type="radio" $name="fruit" value="Strawberry">Strawberry
+```
+> Note: Only one of the above directive can be used at same time. If both are used `$value` directive has precedence.
+
 ### Bind attributes
 ### Events
 ### Element References
