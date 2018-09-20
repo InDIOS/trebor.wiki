@@ -161,7 +161,7 @@ Like `$if` directive, with the `$for` attribute you can show multiple elements e
 </template>
 ```
 
-The code above show a `<h1>` and a `<span>` each time, without a wrapper element.
+The code above show an `<h1>` and a `<span>` each time, without a wrapper element.
 
 ### Input values
 
