@@ -207,6 +207,17 @@ Other directive that work similar to `$value` is `$name`. This directive is used
 > Note: Only one of the above directive can be used at same time. If both are used `$value` directive has precedence.
 
 ### Bind attributes
+
+To assign a value to an attribute `trebor` use the special syntax character `:` prefixing the attribute name:
+
+```html
+<input type="text" :value="someVariable"/>
+<!-- or -->
+<img :alt="`Some text expression ${someValue}`" src="image.png"/>
+```
+
+Bound attributes can receive any javascript expression that return a value, always in the component instance scope.
+
 ### Events
 ### Element References
 ### Directives
