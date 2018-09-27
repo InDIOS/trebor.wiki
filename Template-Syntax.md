@@ -237,7 +237,7 @@ In the event scope there are two parameters that can be used, `$event` that is t
 
 ### Element References
 
-Referencing an element give you a full control over what to do with an HTML element. Reference can be declared prefixing with a `#` following with the name of the reference that it will have in the component instance:
+Referencing an element give you a full control over what to do with an HTML element. Reference can be declared prefixing with a `#` follow with the name of the reference that it will have in the component instance:
 
 ```html
 <input type="text" #my-input-name/>
