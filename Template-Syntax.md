@@ -246,7 +246,8 @@ and in the javascript
 
 ```javascript
 // app.umd.js
-app.$refs.myInputName 
+
+app.$refs.myInputName;
 // -> HTMLInputElement
 ```
 
