@@ -4,3 +4,4 @@
 2. [Getting started](https://github.com/InDIOS/trebor/wiki/Getting-started)
 3. [Template Syntax](https://github.com/InDIOS/trebor/wiki/Template-Syntax)
 4. [Component declaration](https://github.com/InDIOS/trebor/wiki/Component-declaration)
+5. [DOM update](https://github.com/InDIOS/trebor/wiki/DOM-update)
