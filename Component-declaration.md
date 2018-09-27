@@ -1,1 +1,1 @@
-# Component declaration
+## Component declaration
