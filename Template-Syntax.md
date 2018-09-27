@@ -219,5 +219,21 @@ To assign a value to an attribute `trebor` use the special syntax character `:` 
 Bound attributes can receive any javascript expression that return a value, always in the component instance scope.
 
 ### Events
+
+Working with events in the template is quite easy, all you need to do is put an `@` as prefix of any event name:
+
+```html
+<input type="text" @input="someFuncEvent()"/>
+<!-- or -->
+<button @click="someOtherEvent()">Click me!<button/>
+```
+In the event scope there are two parameters that can be used, `$event` that is the HTML event fired and `$el` that is the element who fire the event
+
+```html
+<input type="text" @input="someFuncEvent($event)"/>
+<!-- or -->
+<button @click="someOtherEvent($event, $el, someThingElse)">Click me!<button/>
+```
+
 ### Element References
 ### Directives
