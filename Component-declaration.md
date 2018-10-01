@@ -69,3 +69,7 @@ In this section all valid javascript code is permitted, the only two restriction
 ```
 
 The `ES2015` syntax can be used as well. Expressions like `Arrow function`, `Rest parameters` and `Spread Operators` can be used without fear and other features of the syntax too. The code of this section are trasnpiled with the TypeScript compiler, soo, you can write all the code that `TypeScript Language` acept.
+
+### Template section
+
+The template section are all the html code except the `<style>` and `<script>` tag. Order of the code does not make any change, you can choose the order of the tags and put them wherever you want.
