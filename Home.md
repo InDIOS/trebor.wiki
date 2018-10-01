@@ -5,4 +5,4 @@
 3. [Template Syntax](https://github.com/InDIOS/trebor/wiki/Template-Syntax)
 4. [Component declaration](https://github.com/InDIOS/trebor/wiki/Component-declaration)
 5. [DOM update](https://github.com/InDIOS/trebor/wiki/DOM-update)
-6. [DOM update](https://github.com/InDIOS/trebor/wiki/Extend-with-plugins)
+6. [Extend with plugins](https://github.com/InDIOS/trebor/wiki/Extend-with-plugins)
