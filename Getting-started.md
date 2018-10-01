@@ -2,7 +2,7 @@
 
 Once you have installed the module you can begin to do components for your application. Let's learn how do can do it.
 
-First we need a workspace folder, so, let's do it
+First we need a workspace folder, soo, let's do it
 
 ```bash
 ~$ mkdir trebor-example && cd trebor-example
