@@ -250,5 +250,3 @@ and in the javascript
 app.$refs.myInputName;
 // -> HTMLInputElement
 ```
-
-### Directives
