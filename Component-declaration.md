@@ -29,7 +29,10 @@ In the style section all valid css is allowed and some tricks are included. One 
 <style>
   h1 { 
     color: green;
-    /* Look how in one line we can declare all browser prefixes: (w: webkit, m: moz, s: ms, o: o) */
+    /* 
+      Look how in one line we can declare all browser prefixes: 
+      (w: webkit, m: moz, s: ms, o: o) 
+     */
     -wmso-user-select: none;
   }
 </style>
