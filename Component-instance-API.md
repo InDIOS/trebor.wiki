@@ -1,1 +1,1 @@
-# Component instance API
+## Component instance API
