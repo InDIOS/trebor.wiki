@@ -2,12 +2,14 @@
 
 ### Overview
 
->TO-DO
+`TreborJS` is a `NodeJS` module to compile `component declarated files` into javascript files to be used
+in the browser. The format of a [component declaration file](https://github.com/InDIOS/trebor/wiki/Component-declaration) is specified be the module and described 
+in the it's [documentation](https://github.com/InDIOS/trebor/wiki).
 
 ### Why?
 
 In this days front-end frameworks are very populars comming to be an important part of a web application. Almost all of then have a runtime library that is part of the application, [Vue](https://github.com/vuejs/vue), [React](https://github.com/facebook/react), [Angular](https://github.com/angular/angular), but what if we can do a component that no need a runtime lib? 
-what if can create all components without useless code and can run it self?. That is what `trebor` do, a module that compile an structured html file in a javascript file with just the code you need and nothing more.
+what if can create all components without useless code and can run it self?. That is what `TreborJS` do, a module that compile an structured html file in a javascript file with just the code you need and nothing more.
 
 ### Installation
 
@@ -19,7 +21,7 @@ The recommended installation method is through npm who pairs nicely with Webpack
 
 ### Usage with bundlers
 
-`Trebor` have a loader for `webpack` that it is integrated with the module, all you need to do is just import the loader from the local installation like this:
+`TreborJS` have a loader for `webpack` that it is integrated with the module, all you need to do is just import the loader from the local installation like this:
 
 ```js
 // webpack.config.js
