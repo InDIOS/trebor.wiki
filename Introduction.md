@@ -22,11 +22,15 @@ The recommended installation method is through npm who pairs nicely with Webpack
 `Trebor` have a loader for `webpack` that it is integrated with the module, all you need to do is just import the loader from the local installation like this:
 
 ```js
-// commonjs
-const trebor = require('trebor/loader');
-// or
-// es2015 and beyond
-import trebor from 'trebor/loader';
+// webpack.config.js
+{
+  // other configurations...
+  resolveLoader: {
+    alias: {
+      'trebor-loader': resolve(__dirname, 'node_modules/trebor/loader.js')
+    }
+  },
+}
 ```
 Also it have a plugin for `rollup` that it is integrated with the module too, all you need to do is just import the plugin from the local installation like this:
 
