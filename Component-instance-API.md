@@ -1,7 +1,7 @@
 ## Component instance API
 
 ### Properties
-- $parent: ```ts Component```
+- `$parent:  Component`
 
 ### Methods
-- $set(keyPath: ```ts string```, value: ```ts any```): ```ts void```
+- `$set(keyPath:  string, value: any): void`
