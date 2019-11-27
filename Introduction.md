@@ -1,6 +1,6 @@
-## Introduction
+# Introduction
 
-### Installation
+## Installation
 
 The recommended installation method is through npm who pairs nicely with Webpack and Rollup
 
@@ -44,13 +44,15 @@ Or it can be used as a `CLI` to compile stand-alone components
 #### Loader and Plugin
 
 * `comments`: <`boolean`> Whether or not put comments in generated code.
+* `directives`: <`object[]`> Array of custome directives to use.
+* `format`: <`string`> A string with `'esm'` or `'cjs'`. default to `'esm'`.
 * `include`: <`string`> Pattern for files to include. **Rollup plugin only**.
 * `exclude`: <`string`> Pattern for files to exclude. **Rollup plugin only**.
 
 #### CLI
 Type `-help` in the console to look the cli options
-```bash
+```sh
 ~$ trebor -help
 ```
 
-Now you can go to the next section for learn how to work with this compiler and do awesome things. 
+Now you can go to the [next section](https://github.com/InDIOS/trebor/wiki/Getting-started) for learn how to work with this compiler and do awesome things. 

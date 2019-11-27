@@ -1,4 +1,6 @@
-## Lifecycle Hooks
+# Lifecycle Hooks
+
+Lifecycle hooks must be declared as class methods in the component declaration. Below are shown their names: 
 
 - `willCreate(this: Component): void` - **optional**
 - `willMount(this: Component): void`  - **optional**

@@ -1,1 +1,1 @@
-## Extend with plugins
+# Extend with plugins

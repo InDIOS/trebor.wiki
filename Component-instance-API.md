@@ -25,10 +25,6 @@
 - `$children: Component[]` - **read only**
 <br> Property that contains the component instances declared in the component template.
 
-- `$directives: { [directiveName: string]: DirectiveDefinition }` - **read only**
-<br> Property that contains the directives declared in the component options.
-
-
 ### Methods
 
 - `$get<T>(path: string): T`
@@ -40,6 +36,7 @@
 - `$destroy(): void`
 - `$on(event: string, handler: (data?: any) => void): { $off(): void }`
 - `$once(event: string, handler: (data?: any) => void): void`
+- `$off(event: string, handler: (data?: any) => void): void`
 - `$fire(event: string, data?: any): void`
 - `$notify(key: string): void`
 - `$observe(key: string | string[], handler: () => void): { $unobserve(): void }`

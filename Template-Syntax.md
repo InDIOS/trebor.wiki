@@ -1,23 +1,23 @@
-## Template Syntax
+# Template Syntax
 
-Because `trebor` work with html code, it template syntax is based on some special attribute declaration and a Mustache like syntax interpolation in texts. Every element attribute starting with some of this charaters [`$`, `:`, `@`, `#`] are parsed and evaluated by the instance where it is declared. See how work each one:
+Because `trebor` work with html code, it template syntax is based on some special attribute declaration and some expressions surrounded with braces. Every element attribute starting with some of this charaters [`$`, `:`, `@`, `#`] are parsed and evaluated by the instance where it is declared. See how work each one:
 
-### Interpolation
+## Interpolation
 
-The interpolation text is as simple as type some javascript expression inside a Mustache like syntax (double curly braces):
+The interpolation text is as simple as type some javascript expression inside braces (single curly braces):
 
 ```html
-<h1>Some interpolated {{ 'text' }}</h1>
+<h1>Some interpolated {'text'}</h1>
 ```
 or using a variable declared in the component instance like this
 
 ```html
-<h1>Some interpolated {{ text }}</h1>
+<h1>Some interpolated {text}</h1>
 ```
 
-Everything inside `{{...}}` will be treated as javascript code in the **`instance scope`** and will be replaced by its value in the text.
+Everything inside `{...}` will be treated as javascript code in the **`instance scope`** and will be replaced by its value in the text.
 
-### Insert HTML
+## Insert HTML
 
 If you want insert a piece of html code you must use the `$html` special attribute (directive):
 
@@ -29,7 +29,7 @@ If you want insert a piece of html code you must use the `$html` special attribu
 </div>
 ```
 
-or if you want to escape some special attribute or evaluation from compilation just leave the directive without a value:
+or if you want to escape some special attribute or evaluation from compilation just leave the directive empty:
 
 ```html
 <div $html>
@@ -37,15 +37,15 @@ or if you want to escape some special attribute or evaluation from compilation j
 </div>
 <!-- this will be rendered in  -->
 <div>
-  <p>Some text escaped of {{ compilation }}</p>
+  <p>Some text escaped of { compilation }</p>
 </div>
 ```
 
-See how the Mustache syntax was not touched and rendered as is.
+See how the braces syntax was not touched and rendered as is.
  
 The value of the `$html` directive can be a javascript expression that return a string with the html to be inserted or none if you want escape expressions.
 
-### Conditionals
+## Conditionals
 
 For control what is show in some cases the `if else` statement is very powerfull, for that cases `trebor` has some directive.
 
@@ -91,7 +91,7 @@ If you want to show a serie of elements, use a `<template>` element with this di
 
 > Note: `$else-if` and `$else` are invalid if they are not preceded with an `$if`. This type of mistake provocate an error in compilation time.
 
-### Loops
+## Loops
 
 Make a loop with `trebor` is very simple and intuitive. With the `$for` directive you can iterate over arrays or over objects and have control of the values.
 
@@ -163,7 +163,7 @@ Like `$if` directive, with the `$for` attribute you can show multiple elements e
 
 The code above show an `<h1>` and a `<span>` each time, without a wrapper element.
 
-### Input values
+## Input values
 
 To work easily with `<input>`, `<textarea>` and `<select>` elements `trebor` has the `$value` directive. This directive are used to do two way data binding in mentioned elements, updating the value of the element acording to the value it acept:
 
@@ -189,7 +189,7 @@ To work easily with `<input>`, `<textarea>` and `<select>` elements `trebor` has
 </select>
 ```
 
-Other directive that work similar to `$value` is `$name`. This directive is used when you have a group of checkboxes or radio buttons. It bind the value of each `<input>` element to a variable on the model and update this value whenever it change:
+Other directive that work similar to `$value` is `$name`. This directive is used when you have a group of checkboxes or radio buttons. It bind the value of each `<input>` element to a variable on the component and update this value whenever it change:
 
 ```html
 <!-- Checkbox group -->
@@ -206,7 +206,7 @@ Other directive that work similar to `$value` is `$name`. This directive is used
 ```
 > Note: Only one of the above directive can be used at same time. If both are used `$value` directive has precedence.
 
-### Bind attributes
+## Bind attributes
 
 To assign a value to an attribute `trebor` use the special syntax character `:` prefixing the attribute name:
 
@@ -218,7 +218,7 @@ To assign a value to an attribute `trebor` use the special syntax character `:` 
 
 Bound attributes can receive any javascript expression that return a value, always in the component instance scope.
 
-### Events
+## Events
 
 Working with events in the template is quite easy, all you need to do is put an `@` as prefix of any event name:
 
@@ -235,18 +235,18 @@ In the event scope there are two parameters that can be used, `$event` that is t
 <button @click="someOtherEvent($event, $el, someThingElse)">Click me!</button>
 ```
 
-### Element References
+## Element References
 
 Referencing an element give you a full control over what to do with an HTML element. Reference can be declared prefixing with a `#` follow with the name of the reference that it will have in the component instance:
 
 ```html
-<input type="text" #my-input-name/>
+<input type="text" #MyInputName/>
 ```
 and in the javascript
 
 ```javascript
-// app.umd.js
+// app.js
 
-app.$refs.myInputName;
+app.$refs.MyInputName;
 // -> HTMLInputElement
 ```
